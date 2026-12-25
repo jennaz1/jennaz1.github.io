@@ -1,3 +1,4 @@
+jekyll new --skip-bundle
 
 theme: jekyll-theme-minimal
 title: Innovative Minds Homepage
