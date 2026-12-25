@@ -1,3 +1,3 @@
 layout: page
 title: "Join"
-permalink: /join
+permalink: /join/
